@@ -1,0 +1,19 @@
+{
+  "name": "gomoku-game",
+  "version": "1.0.0",
+  "description": "五子棋游戏 - 基于Web的前端实现",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["gomoku", "五子棋", "game"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "typescript": "^5.3.0"
+  }
+}
